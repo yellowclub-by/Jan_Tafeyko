@@ -1,0 +1,314 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#e9e9e9;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+}
+
+.game{
+
+    width:900px;
+    height:600px;
+
+    background:white;
+
+    border-radius:18px;
+
+    display:flex;
+
+    overflow:hidden;
+
+    border:4px solid #707070;
+
+}
+
+.left{
+
+    width:50%;
+    border-right:4px solid gray;
+
+    position:relative;
+}
+
+.right{
+
+    width:50%;
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:flex-start;
+
+    gap:25px;
+
+    padding:35px;
+
+}
+
+.bg{
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: 0;
+}
+
+.plant-area{
+    width:100%;
+    height:100%;
+
+    position:relative;
+    overflow:hidden;
+}
+
+.prestige{
+
+    position:absolute;
+
+    top:15px;
+    left:15px;
+
+    background:white;
+
+    padding:10px 20px;
+
+    border-radius:12px;
+
+    border:4px solid gray;
+
+    z-index:5;
+
+    font-size:22px;
+}
+
+#upgradeBtn:hover{
+
+    background:#616576;
+}
+
+
+#money{
+
+    margin-top:15px;
+    color:green;
+    font-size:48px;
+}
+
+.plant-box{
+    position:absolute;
+
+    bottom:175px;
+    left:25%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+    justify-content:center;
+    align-items:end;
+
+    background:none;
+    border:none;
+}
+
+#plant{
+
+    width:170px;
+}
+
+.shop-btn,
+.prestige-btn{
+
+    width:100%;
+    max-width:320px;
+
+    height:90px;
+
+    border:none;
+    border-radius:18px;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+
+    font-size:26px;
+
+    transition:.2s;
+
+}
+
+.shop-btn{
+    background:#76b5b1;
+}
+
+.prestige-btn{
+
+    width:100%;
+    max-width:320px;
+
+    height:90px;
+
+    border:none;
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#ffd54a,#ffb300);
+
+    color:#222;
+
+    font-size:26px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.prestige-btn:hover{
+
+    transform:scale(1.03);
+
+    box-shadow:0 8px 18px rgba(255,190,0,.35);
+
+}
+
+.prestige-btn small{
+
+    margin-top:6px;
+    font-size:18px;
+
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:30px;
+    margin-top:40px;
+}
+
+.skill-tree{
+
+    width:260px;
+    min-height:720px;
+
+    background:#ffffff;
+
+    border:4px solid #777;
+    border-radius:20px;
+
+    padding:20px;
+
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+
+}
+
+.skill-tree h2{
+
+    text-align:center;
+    margin-bottom:10px;
+
+}
+
+.skill{
+
+    padding:15px;
+
+    border:3px solid #bdbdbd;
+    border-radius:15px;
+
+    background:#f6f6f6;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+    display:flex;
+    flex-direction:column;
+    gap:6px;
+
+    font-size:22px;
+}
+
+.skill:hover{
+
+    transform:scale(1.03);
+    border-color:#6acb84;
+
+}
+
+.skill span{
+
+    font-size:18px;
+
+}
+
+.skill small{
+
+    color:#666;
+    font-size:16px;
+
+}
+
+.skill.locked{
+
+    opacity:.45;
+}
+
+.skill.unlocked{
+
+    background:#dff7dc;
+    border-color:#67be70;
+}
+
+#generator2Btn{
+
+    width:100%;
+    max-width:320px;
+
+    height:90px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:#6a9cff;
+
+    color:white;
+
+    font-size:24px;
+
+    transition:.2s;
+
+}
+
+#generator2Btn:hover{
+
+    background:#4f88f0;
+
+}

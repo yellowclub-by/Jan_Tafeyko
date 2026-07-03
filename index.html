@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plant Incremental</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Дерево навыков -->
+    <div class="skill-tree">
+
+        <h2>🌳 Skill Tree</h2>
+
+        <button class="skill" id="skill1">
+            🌱 Fast Growth
+            <span>+1k Income</span>
+            <small>Cost: ⭐1</small>
+        </button>
+
+        <button class="skill" id="skill2">
+            💧 Water
+            <span>+20% Income</span>
+            <small>Cost: ⭐2</small>
+        </button>
+
+        <button class="skill" id="skill3">
+            ☀️ Solar Energy
+            <span>x2 Income</span>
+            <small>Cost: ⭐3</small>
+        </button>
+
+        <button class="skill" id="skill4">
+            🍀 Luck
+            <span>+50% Income</span>
+            <small>Cost: ⭐4</small>
+        </button>
+
+        </div>
+
+    </div>
+
+    <div class="game">
+
+    <!-- Левая часть -->
+    <div class="left">
+
+        <div class="prestige">
+            🌟 Prestige:
+            <span id="prestige">0</span>
+        </div>
+
+        
+
+        <div class="plant-area">
+
+            <img src="src/background.jpg" class="bg">
+
+            <div class="plant-box">
+                <img src="src/plant.png" id="plant">
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Правая часть -->
+<!-- Правая часть -->
+<div class="right">
+
+    <button id="upgradeBtn" class="shop-btn">
+        Upgrade
+        <span id="upgradePrice">10$</span>
+    </button>
+
+    <button id="generator2Btn" class="shop-btn">
+        Upgrade II
+        <span>100$</span>
+    </button>
+
+    <div class="money-box">
+        💰 Cash
+        <h2 id="money">0</h2>
+    </div>
+
+<button id="prestigeBtn" class="prestige-btn">
+    ⭐ Prestige
+    <small>
+        Gain:
+        <span id="prestigeReward">0</span> ⭐
+    </small>
+</button>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
